@@ -1,0 +1,11 @@
+<Shell
+    x:Class="ImportExportMarkdown.AppShell"
+    xmlns:local="clr-namespace:ImportExportMarkdown"
+    Title="ImportExportMarkdown">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>
